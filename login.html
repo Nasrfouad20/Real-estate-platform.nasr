@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - منصة عقار</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* تنسيقات أساسية للواجهة */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f4f4f9; /* نفس الخلفية الخفيفة للموقع */
+            font-family: 'Arial', sans-serif;
+            direction: rtl;
+        }
+
+        /* حاوية النموذج */
+        .login-container {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px; /* حجم مناسب لنموذج تسجيل الدخول */
+            text-align: center;
+        }
+
+        .login-container h2 {
+            color: #007bff;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+
+        /* مجموعات الحقول */
+        .form-group {
+            margin-bottom: 20px;
+            text-align: right;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        /* زر تسجيل الدخول */
+        .login-btn-submit {
+            width: 100%;
+            background-color: #ffc107; /* لون مميز يجذب الانتباه */
+            color: #333;
+            padding: 15px;
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+        }
+
+        .login-btn-submit:hover {
+            background-color: #e0a800;
+        }
+
+        /* روابط مساعدة */
+        .links-section {
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        .links-section a {
+            color: #007bff;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="login-container">
+        <h2>تسجيل الدخول إلى منصة عقار</h2>
+        
+        <form id="loginForm">
+            
+            <div class="form-group">
+                <label for="email">البريد الإلكتروني أو اسم المستخدم:</label>
+                <input type="text" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">كلمة المرور:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <button type="submit" class="login-btn-submit">دخول</button>
+        </form>
+
+        <div class="links-section">
+            <a href="forgot_password.html">هل نسيت كلمة المرور؟</a> | 
+            <a href="register.html">إنشاء حساب جديد</a>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

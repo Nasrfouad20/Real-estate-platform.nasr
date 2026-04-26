@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة عقار - اكتشف عقارك المثالي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">منصة عقار</div>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="new.html">اعرض عقارك</a>
+            <a href="porjekt.html">المشاريع</a>
+            <a href="contact.html">اتصل بنا</a>
+        </nav>
+        <button class="login-btn"><a href="login.html">تسجيل الدخول</a></button>
+    </header>
+
+    <section class="hero-search">
+        <h1>اكتشف عقارك المثالي. ابدأ البحث الآن.</h1>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="ابحث بالمنطقة، أو المدينة، أو الميزانية...">
+            <select id="propertyType">
+                <option value="all">كل الأنواع</option>
+                <option value="apartment">شقة</option>
+                <option value="villa">فيلا</option>
+                <option value="land">أرض</option>
+            </select>
+            <button id="searchBtn">بحث</button>
+        </div>
+        <p id="searchMessage" class="hidden"></p>
+    </section>
+
+    <section class="featured-properties">
+        <h2>عقارات مميزة لهذا الأسبوع</h2>
+        <div class="properties-grid">
+            <div class="property-card">
+                <img src="placeholder-1.jpg" alt="صورة شقة فاخرة">
+                <h3>شقة فاخرة - وسط المدينة</h3>
+                <p class="price">3,500,000 ر.س</p>
+                <div class="details">
+                    <span>3 غرف نوم</span>
+                    <span>2 حمام</span>
+                    <span>150 م²</span>
+                </div>
+            </div>
+
+             <div class="property-card">
+                <img src="placeholder-2.jpg" alt="صورة فيلا">
+                <h3>فيلا مستقلة - حي الهدوء</h3>
+                <p class="price">7,800,000 ر.س</p>
+                <div class="details">
+                    <span>5 غرف نوم</span>
+                    <span>4 حمام</span>
+                    <span>300 م²</span>
+                </div>
+            </div>
+
+            </div>
+        <button class="view-all-btn"><a href="all_properties.html">شاهد كل العقارات</a></button>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 منصة عقار. جميع الحقوق محفوظة.</p>
+        <div class="social-links">
+            <a href="#">فيسبوك</a>
+            <a href="#">تويتر</a>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

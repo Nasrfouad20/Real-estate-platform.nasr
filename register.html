@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء حساب جديد - منصة عقار</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* تنسيقات تسجيل الدخول (يمكن إعادة استخدام جزء منها) */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f4f4f9;
+            font-family: 'Arial', sans-serif;
+            direction: rtl;
+        }
+
+        /* حاوية النموذج (أكبر قليلاً من تسجيل الدخول) */
+        .register-container {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 500px; 
+            text-align: center;
+        }
+
+        .register-container h2 {
+            color: #28a745; /* لون أخضر مميز للتسجيل */
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+
+        /* مجموعات الحقول */
+        .form-group {
+            margin-bottom: 20px;
+            text-align: right;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        /* زر التسجيل */
+        .register-btn-submit {
+            width: 100%;
+            background-color: #28a745; 
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+        }
+
+        .register-btn-submit:hover {
+            background-color: #1e7e34;
+        }
+
+        /* روابط مساعدة */
+        .links-section {
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        .links-section a {
+            color: #007bff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="register-container">
+        <h2>إنشاء حساب جديد</h2>
+        <p style="color: #666; margin-bottom: 20px;">انضم إلينا وابدأ ببيع أو استئجار عقارك اليوم.</p>
+
+        <form id="registerForm">
+            
+            <div class="form-group">
+                <label for="fullName">الاسم الكامل:</label>
+                <input type="text" id="fullName" name="fullName" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">البريد الإلكتروني:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="phone">رقم الهاتف:</label>
+                <input type="tel" id="phone" name="phone" required placeholder="مثال: 011xxxxxxxx">
+            </div>
+
+            <div class="form-group">
+                <label for="password">كلمة المرور:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <div class="form-group">
+                <label for="confirmPassword">تأكيد كلمة المرور:</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" required>
+            </div>
+
+            <div class="form-group">
+                <label for="userType">تسجيل كـ:</label>
+                <select id="userType" name="userType" required>
+                    <option value="buyer">مشترٍ/مستأجر</option>
+                    <option value="seller">بائع فردي</option>
+                    <option value="broker">وسيط/شركة عقارية</option>
+                </select>
+            </div>
+
+            <button type="submit" class="register-btn-submit">إنشاء الحساب</button>
+        </form>
+
+        <div class="links-section">
+            لديك حساب بالفعل؟ <a href="login.html">تسجيل الدخول</a>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

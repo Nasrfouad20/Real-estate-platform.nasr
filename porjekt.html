@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المشاريع العقارية - منصة عقار</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* التنسيقات الخاصة بصفحة المشاريع */
+
+        .projects-intro {
+            padding: 50px;
+            text-align: center;
+            background-color: #f0f8ff; /* لون خفيف لجذب الانتباه */
+            margin-bottom: 40px;
+            border-bottom: 3px solid #007bff;
+        }
+        .projects-intro h1 {
+            color: #007bff;
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+        .projects-intro p {
+            font-size: 18px;
+            color: #555;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .projects-container {
+            padding: 20px 50px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+        }
+
+        .project-card {
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: right;
+            border-top: 5px solid #ffc107; /* شريط علوي بلون مميز */
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .project-info {
+            padding: 20px;
+        }
+
+        .project-info h3 {
+            color: #333;
+            font-size: 24px;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .project-details p {
+            margin: 5px 0;
+            font-size: 16px;
+            color: #666;
+        }
+
+        .project-details span {
+            font-weight: bold;
+            color: #007bff;
+            margin-left: 5px;
+        }
+
+        .price-tag {
+            background-color: #dc3545;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 15px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="projects-intro">
+        <h1>أكبر المشاريع العقارية في السوق</h1>
+        <p>اكتشف أحدث وأفخم المجمعات السكنية والتجارية من كبرى الشركات المطورة، وابدأ استثمارك العقاري بثقة.</p>
+    </section>
+
+    <section class="projects-container">
+
+        <div class="project-card">
+            <img src="project-placeholder-1.jpg" alt="صورة مشروع كمبوند ذا فيو">
+            <div class="project-info">
+                <h3>كمبوند "ذا فيو" السكني</h3>
+                <div class="project-details">
+                    <p>المطور: <span>شركة المستقبل العقارية</span></p>
+                    <p>الموقع: <span>المدينة الجديدة - الحي الرابع</span></p>
+                    <p>الحالة: <span>قيد الإنشاء (تسليم 2026)</span></p>
+                </div>
+                <div class="price-tag">
+                    يبدأ السعر من: 1,800,000 ر.س
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="project-placeholder-2.jpg" alt="صورة مشروع أبراج الأعمال">
+            <div class="project-info">
+                <h3>أبراج الأعمال (مكاتب ومحلات)</h3>
+                <div class="project-details">
+                    <p>المطور: <span>شركة القمة للاستثمار</span></p>
+                    <p>الموقع: <span>المنطقة التجارية المركزية</span></p>
+                    <p>الحالة: <span>جاهز للتسليم الفوري</span></p>
+                </div>
+                <div class="price-tag">
+                    يبدأ السعر من: 950,000 ر.س
+                </div>
+            </div>
+        </div>
+        
+        <div class="project-card">
+            <img src="project-placeholder-3.jpg" alt="صورة مشروع فيلات الشاطئ">
+            <div class="project-info">
+                <h3>فيلات "الشاطئ الأزرق"</h3>
+                <div class="project-details">
+                    <p>المطور: <span>مجموعة النخبة العقارية</span></p>
+                    <p>الموقع: <span>الساحل الشمالي - المرحلة الخامسة</span></p>
+                    <p>الحالة: <span>مرحلة التخطيط (طرح قريباً)</span></p>
+                </div>
+                <div class="price-tag">
+                    سعر الوحدة يبدأ من: 4,200,000 ر.س
+                </div>
+            </div>
+        </div>
+        
+        </section>
+
+    </body>
+</html>

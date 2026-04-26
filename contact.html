@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - منصة عقار</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* التنسيقات الخاصة بصفحة "اتصل بنا" */
+
+        .contact-container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 30px;
+            display: flex;
+            gap: 40px;
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-info, .contact-form {
+            flex: 1;
+            padding: 20px;
+        }
+
+        .contact-info h2, .contact-form h2 {
+            color: #007bff;
+            border-bottom: 2px solid #f4f4f9;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
+
+        /* معلومات الاتصال */
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+        .info-item .icon {
+            font-size: 24px;
+            color: #ffc107;
+            margin-left: 15px;
+        }
+        .info-item p {
+            margin: 0;
+            color: #555;
+        }
+        .info-item strong {
+            display: block;
+            color: #333;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        /* نموذج الاتصال */
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #555;
+        }
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+        .submit-btn-contact {
+            width: 100%;
+            background-color: #007bff;
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .submit-btn-contact:hover {
+            background-color: #0056b3;
+        }
+        .contact-container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 30px;
+            display: flex;
+            gap: 40px;
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        /* ... (بقية التنسيقات كما هي) ... */
+
+        .info-item .icon {
+            font-size: 24px;
+            color: #ffc107;
+            margin-left: 15px;
+        }
+        .info-item p {
+            margin: 0;
+            color: #555;
+        }
+        .info-item strong {
+            display: block;
+            color: #333;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        /* ... (تنسيقات نموذج الاتصال والزر العائم كما هي) ... */
+    </style>
+</head>
+<body>
+    
+    <div class="contact-container">
+        
+        <div class="contact-info">
+            <h2>معلومات التواصل</h2>
+            <p style="color: #666; margin-bottom: 30px;">نحن هنا للإجابة على جميع استفساراتك العقارية، سواء كنت بائعاً، مشترياً، أو مطوراً.</p>
+
+            <div class="info-item">
+                <span class="icon">&#9993;</span> <div>
+                    <strong>البريد الإلكتروني الأساسي</strong>
+                    <p>**nasrfouad43@gmail.com**</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="icon">&#9993;</span> <div>
+                    <strong>البريد الإلكتروني الاحتياطي</strong>
+                    <p>**nfusa2001@gmail.com**</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="icon">&#9742;</span> <div>
+                    <strong>رقم الهاتف (اتصال)</strong>
+                    <p>**01148062925**</p>
+                </div>
+            </div>
+            
+            <div class="info-item whatsapp-item">
+                <span class="icon" style="color: #25D366;">&#9990;</span> 
+                <div>
+                    <strong>الواتساب (للمحادثة الفورية)</strong>
+                    <p><a href="https://wa.me/201148062925" target="_blank" style="color: #25D366; font-weight: bold;">**01148062925**</a></p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="icon">&#9992;</span> <div>
+                    <strong>المكتب الرئيسي</strong>
+                    <p>**حدائق القبة، القاهرة، مصر**</p>
+                </div>
+            </div>
+            
+            </div>
+
+        <div class="contact-form">
+            <h2>أرسل رسالة</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">الاسم الكامل:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">الرسالة:</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn-contact">إرسال الرسالة</button>
+            </form>
+        </div>
+        
+    </div>
+
+    <a href="https://wa.me/201148062925" class="whatsapp-float" target="_blank" title="تواصل معنا عبر واتساب">
+        <span class="whatsapp-icon">&#9990;</span> 
+    </a>
+
+    <script src="script-contact.js"></script>
+</body>
+</html>
